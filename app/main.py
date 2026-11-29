@@ -22,15 +22,16 @@ app = FastAPI(
 
 # Configure CORS
 # In production FRONTEND_URL is set to the Netlify URL in the Render dashboard
+frontend_url = settings.FRONTEND_URL.rstrip("/")
 origins = [
-    settings.FRONTEND_URL,
+    frontend_url,
     "http://localhost:5173",
     "http://127.0.0.1:5173",
     "http://localhost:3000",
 ]
 
 # Allow all origins only in local dev (no FRONTEND_URL configured)
-allow_all = settings.FRONTEND_URL == "http://localhost:5173"
+allow_all = frontend_url == "http://localhost:5173"
 
 app.add_middleware(
     CORSMiddleware,
