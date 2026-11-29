@@ -1,0 +1,401 @@
+EmployeeID,Age,Department,MonthlyIncome,YearsAtCompany,JobSatisfaction,WorkLifeBalance,OverTime,PerformanceRating,Attrition
+EMP-40000,57,Research & Development,7316.72,1,3,1,No,4,No
+EMP-40001,39,Sales,4250.03,0,4,1,Yes,4,No
+EMP-40002,26,Research & Development,4978.37,1,1,1,No,3,No
+EMP-40003,35,Sales,6256.86,2,4,4,Yes,3,Yes
+EMP-40004,46,Research & Development,7611.55,8,1,4,Yes,3,No
+EMP-40005,33,Human Resources,5487.51,2,3,3,No,3,No
+EMP-40006,49,Research & Development,7476.7,7,4,4,No,4,No
+EMP-40007,56,Research & Development,5937.91,2,3,3,No,3,No
+EMP-40008,22,Sales,5126.2,1,2,4,No,3,Yes
+EMP-40009,24,Research & Development,5167.75,3,2,1,Yes,3,Yes
+EMP-40010,28,Research & Development,5948.6,1,4,1,No,4,No
+EMP-40011,30,Research & Development,7664.39,9,1,2,Yes,3,No
+EMP-40012,57,Research & Development,7847.47,4,4,2,Yes,3,No
+EMP-40013,44,Sales,7970.09,8,1,3,No,3,No
+EMP-40014,45,Research & Development,7689.71,5,2,3,No,3,No
+EMP-40015,31,Research & Development,6060.13,2,1,2,Yes,3,No
+EMP-40016,33,Human Resources,5583.6,1,2,3,No,4,No
+EMP-40017,40,Research & Development,6363.36,0,4,4,No,3,No
+EMP-40018,53,Research & Development,7312.0,3,3,1,Yes,3,Yes
+EMP-40019,45,Sales,11251.71,23,3,2,Yes,4,No
+EMP-40020,43,Human Resources,7401.11,6,3,2,No,3,No
+EMP-40021,24,Research & Development,4793.11,1,1,4,Yes,4,No
+EMP-40022,48,Research & Development,7619.08,8,3,3,No,4,No
+EMP-40023,40,Research & Development,6647.97,7,1,2,No,4,No
+EMP-40024,30,Research & Development,5418.43,1,3,2,No,3,Yes
+EMP-40025,34,Sales,4976.19,0,1,4,No,3,Yes
+EMP-40026,23,Sales,4240.5,0,1,1,No,4,No
+EMP-40027,57,Research & Development,9344.18,10,2,2,Yes,4,Yes
+EMP-40028,50,Research & Development,9662.36,9,2,2,No,3,Yes
+EMP-40029,32,Research & Development,6067.06,1,4,4,No,3,No
+EMP-40030,55,Research & Development,6407.59,1,2,2,Yes,3,No
+EMP-40031,25,Research & Development,5180.32,4,1,2,No,4,No
+EMP-40032,25,Research & Development,6010.0,4,2,1,Yes,3,Yes
+EMP-40033,22,Research & Development,4871.16,1,2,2,Yes,3,No
+EMP-40034,46,Research & Development,7155.13,4,2,4,No,3,No
+EMP-40035,47,Sales,5827.44,1,1,1,No,3,Yes
+EMP-40036,32,Human Resources,5400.48,3,1,1,No,4,No
+EMP-40037,44,Research & Development,5959.94,1,4,1,Yes,3,No
+EMP-40038,23,Research & Development,5006.2,2,2,3,No,3,No
+EMP-40039,40,Sales,7222.24,2,2,4,Yes,3,Yes
+EMP-40040,50,Sales,8087.87,8,1,3,No,3,No
+EMP-40041,25,Research & Development,4384.38,2,4,2,No,3,No
+EMP-40042,37,Sales,7394.85,8,4,1,No,3,No
+EMP-40043,58,Research & Development,8259.04,2,1,3,No,3,No
+EMP-40044,48,Research & Development,5971.87,2,2,2,No,4,No
+EMP-40045,26,Research & Development,6452.18,4,4,3,No,3,No
+EMP-40046,36,Sales,5276.78,0,4,1,No,4,No
+EMP-40047,44,Sales,9079.41,14,2,2,No,3,No
+EMP-40048,24,Human Resources,4209.89,3,4,1,No,3,No
+EMP-40049,39,Research & Development,6793.91,3,2,1,No,3,Yes
+EMP-40050,47,Sales,8407.3,9,4,3,No,3,No
+EMP-40051,27,Sales,6262.42,6,4,4,Yes,3,No
+EMP-40052,38,Human Resources,5749.51,3,1,2,Yes,3,No
+EMP-40053,59,Sales,10278.54,13,4,2,No,3,No
+EMP-40054,48,Research & Development,6048.05,0,2,4,No,3,No
+EMP-40055,41,Research & Development,5719.64,0,4,2,No,3,No
+EMP-40056,27,Research & Development,5258.27,4,1,3,No,3,No
+EMP-40057,56,Research & Development,6559.49,2,4,2,No,3,No
+EMP-40058,33,Research & Development,7527.1,3,3,3,No,3,No
+EMP-40059,24,Sales,3851.96,1,2,2,No,3,No
+EMP-40060,25,Research & Development,5108.88,2,3,3,Yes,4,No
+EMP-40061,25,Research & Development,4436.78,4,1,4,No,3,Yes
+EMP-40062,25,Human Resources,4301.77,4,3,2,No,4,No
+EMP-40063,42,Research & Development,11168.7,21,4,3,No,3,No
+EMP-40064,23,Research & Development,4944.62,2,2,1,No,4,No
+EMP-40065,37,Sales,6466.9,1,3,1,Yes,3,Yes
+EMP-40066,28,Research & Development,5229.73,1,4,1,Yes,3,No
+EMP-40067,40,Sales,6110.11,2,3,2,No,3,No
+EMP-40068,54,Research & Development,8500.24,9,4,3,Yes,3,No
+EMP-40069,30,Sales,5799.41,0,4,1,Yes,4,No
+EMP-40070,58,Sales,7947.31,1,3,2,No,3,No
+EMP-40071,38,Sales,7542.2,11,1,3,No,3,No
+EMP-40072,48,Sales,7612.78,5,2,1,No,3,No
+EMP-40073,54,Research & Development,7156.43,1,1,1,Yes,3,Yes
+EMP-40074,33,Research & Development,5182.61,1,3,2,No,3,No
+EMP-40075,32,Research & Development,7773.11,9,4,3,No,3,No
+EMP-40076,34,Sales,8469.04,11,3,2,No,3,No
+EMP-40077,52,Research & Development,6795.71,1,4,1,No,3,No
+EMP-40078,34,Research & Development,5551.48,2,4,2,No,3,Yes
+EMP-40079,59,Human Resources,10119.38,8,1,2,No,3,No
+EMP-40080,47,Research & Development,8569.7,7,1,1,No,3,No
+EMP-40081,52,Research & Development,8703.42,8,3,1,Yes,3,No
+EMP-40082,43,Research & Development,5712.47,3,2,3,Yes,3,No
+EMP-40083,27,Sales,6366.4,6,1,3,Yes,4,No
+EMP-40084,41,Research & Development,6448.85,1,4,1,Yes,3,No
+EMP-40085,42,Sales,4207.29,0,3,1,Yes,4,Yes
+EMP-40086,31,Sales,6631.12,6,3,4,No,3,No
+EMP-40087,40,Sales,6199.98,3,2,4,Yes,4,No
+EMP-40088,56,Research & Development,9097.49,9,3,3,No,3,No
+EMP-40089,47,Research & Development,5715.57,0,1,2,No,3,No
+EMP-40090,28,Research & Development,6401.09,7,4,1,Yes,3,No
+EMP-40091,58,Research & Development,8225.19,1,3,1,No,3,No
+EMP-40092,29,Sales,5802.16,5,3,2,Yes,4,No
+EMP-40093,26,Research & Development,5159.34,0,4,3,No,3,Yes
+EMP-40094,57,Research & Development,7576.2,4,3,4,No,3,Yes
+EMP-40095,49,Human Resources,8375.25,6,3,3,Yes,3,Yes
+EMP-40096,24,Research & Development,4920.99,2,2,2,No,4,No
+EMP-40097,29,Research & Development,5281.21,1,1,1,No,3,Yes
+EMP-40098,36,Research & Development,6134.29,3,3,4,Yes,3,No
+EMP-40099,48,Sales,8724.98,8,1,2,No,3,Yes
+EMP-40100,57,Sales,5769.45,1,2,1,No,3,No
+EMP-40101,37,Sales,4858.1,1,1,3,Yes,4,No
+EMP-40102,47,Sales,6760.25,1,2,4,No,3,No
+EMP-40103,25,Research & Development,4273.88,4,1,1,Yes,3,Yes
+EMP-40104,33,Human Resources,5321.65,2,1,1,No,3,Yes
+EMP-40105,38,Research & Development,5507.4,0,3,1,Yes,4,No
+EMP-40106,47,Research & Development,7513.12,7,1,1,No,3,No
+EMP-40107,52,Research & Development,7745.06,6,3,1,No,4,No
+EMP-40108,36,Sales,5542.95,0,3,3,Yes,3,Yes
+EMP-40109,55,Sales,12505.58,20,1,2,No,4,No
+EMP-40110,50,Research & Development,6924.93,4,3,4,Yes,4,Yes
+EMP-40111,30,Research & Development,5304.97,3,1,3,No,3,No
+EMP-40112,35,Human Resources,5361.24,2,4,4,Yes,4,No
+EMP-40113,57,Research & Development,8357.17,11,3,1,No,3,No
+EMP-40114,25,Research & Development,4835.03,1,4,2,No,3,No
+EMP-40115,59,Research & Development,8030.83,1,4,1,No,4,No
+EMP-40116,58,Research & Development,7749.99,0,3,3,Yes,3,No
+EMP-40117,45,Research & Development,7327.54,7,2,3,No,3,Yes
+EMP-40118,38,Sales,5788.98,4,2,4,No,3,No
+EMP-40119,34,Sales,6232.96,4,4,1,No,3,No
+EMP-40120,41,Sales,6527.56,1,4,1,No,4,No
+EMP-40121,38,Research & Development,6882.91,5,1,2,No,3,Yes
+EMP-40122,48,Research & Development,8263.58,7,4,2,No,4,No
+EMP-40123,54,Sales,8005.1,2,3,1,No,3,No
+EMP-40124,42,Research & Development,7416.52,8,2,4,Yes,3,Yes
+EMP-40125,38,Sales,5908.02,2,2,2,No,3,No
+EMP-40126,43,Research & Development,8670.76,7,2,1,No,3,No
+EMP-40127,46,Research & Development,6061.91,0,3,1,Yes,3,Yes
+EMP-40128,24,Research & Development,4409.6,3,1,1,No,3,No
+EMP-40129,48,Research & Development,10188.39,17,3,3,No,3,No
+EMP-40130,48,Sales,10527.09,19,3,4,No,3,No
+EMP-40131,33,Research & Development,5604.3,1,2,1,Yes,3,Yes
+EMP-40132,36,Sales,5342.43,2,3,1,Yes,3,Yes
+EMP-40133,59,Sales,7382.62,0,4,1,No,3,No
+EMP-40134,41,Sales,7838.36,10,3,2,Yes,4,No
+EMP-40135,43,Research & Development,5665.97,4,2,1,No,3,No
+EMP-40136,23,Research & Development,5023.97,2,2,3,No,3,No
+EMP-40137,25,Research & Development,4589.08,0,3,3,Yes,4,No
+EMP-40138,34,Research & Development,8780.65,13,4,4,No,3,No
+EMP-40139,53,Sales,7086.21,3,4,1,No,3,No
+EMP-40140,43,Human Resources,5722.27,1,2,1,Yes,4,Yes
+EMP-40141,46,Research & Development,6920.88,2,4,1,No,3,No
+EMP-40142,48,Research & Development,7501.41,1,4,3,Yes,3,No
+EMP-40143,38,Research & Development,6546.7,4,1,2,No,3,No
+EMP-40144,27,Sales,6414.75,6,1,2,No,4,No
+EMP-40145,37,Sales,7517.05,9,4,1,No,4,No
+EMP-40146,29,Research & Development,4643.82,3,4,2,No,4,No
+EMP-40147,54,Sales,9400.46,8,1,4,No,3,Yes
+EMP-40148,31,Sales,6025.05,2,1,3,Yes,3,Yes
+EMP-40149,55,Research & Development,7576.46,1,1,1,No,3,No
+EMP-40150,40,Research & Development,10340.83,19,2,2,No,3,Yes
+EMP-40151,35,Research & Development,5908.23,1,2,1,No,4,No
+EMP-40152,24,Research & Development,5206.26,1,1,1,No,3,Yes
+EMP-40153,44,Human Resources,12492.1,22,1,3,No,3,No
+EMP-40154,32,Sales,5653.12,0,1,3,No,3,Yes
+EMP-40155,27,Research & Development,6198.29,6,2,2,No,3,No
+EMP-40156,55,Research & Development,9365.05,13,2,3,No,3,No
+EMP-40157,22,Sales,4603.39,1,4,4,No,3,No
+EMP-40158,56,Sales,7133.95,0,3,1,No,3,No
+EMP-40159,46,Research & Development,7105.42,2,4,3,No,3,No
+EMP-40160,50,Research & Development,7312.34,0,3,2,No,4,No
+EMP-40161,44,Sales,6462.91,2,3,2,Yes,4,No
+EMP-40162,39,Research & Development,8630.59,7,3,2,No,3,No
+EMP-40163,35,Research & Development,4744.43,2,4,4,Yes,4,No
+EMP-40164,38,Research & Development,6291.61,2,2,3,Yes,3,No
+EMP-40165,23,Research & Development,4360.89,2,2,3,No,3,Yes
+EMP-40166,52,Research & Development,6515.67,4,2,4,No,3,No
+EMP-40167,40,Research & Development,7828.94,9,2,3,No,3,No
+EMP-40168,53,Human Resources,6115.7,1,4,3,No,3,No
+EMP-40169,49,Sales,8323.14,8,1,3,No,3,Yes
+EMP-40170,29,Sales,5840.86,4,3,4,Yes,3,No
+EMP-40171,43,Research & Development,6861.12,1,2,4,No,3,No
+EMP-40172,45,Research & Development,5445.45,1,2,2,No,3,No
+EMP-40173,59,Research & Development,8265.07,2,4,4,No,3,Yes
+EMP-40174,23,Research & Development,4898.85,2,3,4,No,3,Yes
+EMP-40175,40,Sales,6567.31,1,2,2,No,3,No
+EMP-40176,23,Sales,4580.95,2,1,4,No,3,No
+EMP-40177,49,Research & Development,6620.65,4,2,3,Yes,3,Yes
+EMP-40178,53,Research & Development,9009.5,12,3,1,No,3,No
+EMP-40179,40,Research & Development,4924.92,0,1,2,No,3,Yes
+EMP-40180,37,Research & Development,6246.69,2,4,1,No,4,No
+EMP-40181,51,Research & Development,7466.15,0,1,1,No,3,Yes
+EMP-40182,43,Sales,5851.03,1,3,2,No,3,No
+EMP-40183,35,Research & Development,7927.48,9,3,1,No,3,No
+EMP-40184,22,Research & Development,3345.93,0,1,1,No,3,Yes
+EMP-40185,23,Research & Development,4948.19,2,2,2,No,3,Yes
+EMP-40186,43,Sales,6341.14,0,3,2,Yes,4,No
+EMP-40187,54,Human Resources,6451.13,2,1,3,Yes,3,No
+EMP-40188,36,Research & Development,7507.67,9,3,2,Yes,4,No
+EMP-40189,43,Sales,7369.55,4,2,4,Yes,3,Yes
+EMP-40190,32,Research & Development,4799.74,6,2,1,No,3,Yes
+EMP-40191,25,Human Resources,5801.27,2,1,2,No,4,No
+EMP-40192,28,Sales,6702.21,7,4,3,Yes,4,No
+EMP-40193,42,Research & Development,7790.04,6,4,2,No,4,No
+EMP-40194,28,Research & Development,4992.37,2,2,1,Yes,4,Yes
+EMP-40195,25,Research & Development,3966.37,2,4,2,No,3,No
+EMP-40196,33,Research & Development,8460.44,12,2,1,Yes,3,No
+EMP-40197,48,Research & Development,7290.45,4,4,2,Yes,3,No
+EMP-40198,38,Sales,7059.27,6,2,3,Yes,3,No
+EMP-40199,41,Sales,6932.56,2,3,4,No,3,No
+EMP-40200,52,Sales,7367.24,1,1,3,No,3,No
+EMP-40201,47,Research & Development,8912.74,6,1,2,Yes,3,Yes
+EMP-40202,52,Research & Development,7752.31,4,4,1,No,4,No
+EMP-40203,56,Sales,7315.27,3,1,3,Yes,3,Yes
+EMP-40204,30,Research & Development,5786.95,4,4,4,No,3,No
+EMP-40205,26,Research & Development,5079.4,1,2,4,No,3,No
+EMP-40206,29,Sales,7179.51,7,3,1,Yes,3,No
+EMP-40207,42,Research & Development,8479.78,14,1,2,No,3,No
+EMP-40208,37,Research & Development,8215.12,11,3,3,No,4,No
+EMP-40209,37,Research & Development,6675.72,1,1,3,No,3,Yes
+EMP-40210,39,Sales,5975.87,2,2,1,No,4,No
+EMP-40211,49,Research & Development,8978.61,8,1,3,No,3,No
+EMP-40212,39,Human Resources,6915.87,4,1,1,No,3,Yes
+EMP-40213,35,Research & Development,6623.52,3,2,1,No,3,No
+EMP-40214,58,Research & Development,9904.14,13,4,2,No,3,No
+EMP-40215,37,Research & Development,5726.76,3,4,1,No,3,No
+EMP-40216,42,Sales,6622.16,3,2,3,No,3,Yes
+EMP-40217,22,Research & Development,3340.67,0,4,1,No,3,No
+EMP-40218,32,Sales,4898.16,0,1,3,No,3,Yes
+EMP-40219,32,Sales,5211.73,0,3,1,No,4,No
+EMP-40220,23,Research & Development,5910.78,2,2,2,No,3,Yes
+EMP-40221,53,Sales,7481.63,2,1,2,No,3,Yes
+EMP-40222,40,Research & Development,6825.14,3,2,1,Yes,3,No
+EMP-40223,26,Sales,6528.69,5,3,1,No,3,No
+EMP-40224,24,Sales,4591.21,3,1,1,No,3,Yes
+EMP-40225,49,Research & Development,7320.95,4,1,2,No,3,Yes
+EMP-40226,47,Human Resources,7965.25,1,3,4,Yes,3,No
+EMP-40227,44,Sales,7972.53,8,3,1,Yes,3,Yes
+EMP-40228,51,Research & Development,7249.86,0,4,4,No,3,No
+EMP-40229,29,Sales,5398.24,0,1,1,No,3,No
+EMP-40230,57,Research & Development,6423.13,1,3,3,No,3,No
+EMP-40231,50,Research & Development,6936.29,1,3,2,No,3,No
+EMP-40232,34,Sales,5558.05,1,1,4,No,3,No
+EMP-40233,46,Research & Development,7627.98,5,4,4,No,3,No
+EMP-40234,43,Sales,5737.53,1,2,2,No,3,No
+EMP-40235,54,Sales,7399.85,5,4,4,No,3,No
+EMP-40236,58,Research & Development,6854.39,0,3,1,No,3,No
+EMP-40237,28,Research & Development,4681.32,0,2,4,No,4,No
+EMP-40238,44,Research & Development,7480.99,3,2,1,No,3,Yes
+EMP-40239,27,Research & Development,7250.39,6,4,4,Yes,4,Yes
+EMP-40240,36,Research & Development,8467.96,9,2,3,Yes,3,Yes
+EMP-40241,36,Research & Development,9646.11,15,3,4,No,3,No
+EMP-40242,55,Research & Development,7547.4,5,1,4,No,3,Yes
+EMP-40243,35,Research & Development,6304.66,5,1,1,No,3,No
+EMP-40244,50,Research & Development,7625.96,4,1,2,Yes,4,Yes
+EMP-40245,37,Research & Development,6080.54,4,4,3,No,4,No
+EMP-40246,50,Research & Development,6846.32,0,1,2,No,3,No
+EMP-40247,44,Research & Development,7202.29,3,1,1,No,3,Yes
+EMP-40248,31,Research & Development,5801.77,2,1,3,No,3,Yes
+EMP-40249,25,Research & Development,5615.08,2,2,4,No,4,Yes
+EMP-40250,33,Research & Development,5347.25,3,2,2,No,3,Yes
+EMP-40251,55,Research & Development,7459.7,0,2,2,No,3,No
+EMP-40252,25,Research & Development,4582.61,2,3,2,Yes,3,No
+EMP-40253,41,Research & Development,5215.44,0,3,4,Yes,4,Yes
+EMP-40254,49,Research & Development,11489.27,19,3,1,Yes,4,No
+EMP-40255,49,Research & Development,7149.52,0,1,4,No,4,Yes
+EMP-40256,27,Human Resources,5202.81,1,2,4,Yes,3,No
+EMP-40257,35,Research & Development,8062.48,11,3,1,Yes,3,No
+EMP-40258,56,Human Resources,7916.09,3,4,1,Yes,3,No
+EMP-40259,22,Sales,4341.86,0,2,4,Yes,3,Yes
+EMP-40260,40,Sales,5524.43,2,1,1,No,3,Yes
+EMP-40261,22,Research & Development,3514.43,0,2,2,Yes,3,No
+EMP-40262,34,Human Resources,5422.7,1,1,3,No,3,No
+EMP-40263,29,Research & Development,4867.91,0,3,1,No,3,No
+EMP-40264,39,Sales,6126.8,2,1,3,Yes,4,Yes
+EMP-40265,56,Research & Development,9385.66,8,1,2,No,3,No
+EMP-40266,44,Research & Development,6890.71,4,4,1,No,3,No
+EMP-40267,47,Sales,7597.79,4,2,4,No,3,No
+EMP-40268,59,Research & Development,7383.25,1,1,4,Yes,3,Yes
+EMP-40269,41,Human Resources,7374.02,2,4,2,No,4,No
+EMP-40270,23,Research & Development,4888.43,2,4,1,No,3,Yes
+EMP-40271,47,Sales,7664.43,0,4,4,Yes,3,No
+EMP-40272,57,Sales,9521.21,9,3,1,Yes,3,Yes
+EMP-40273,46,Research & Development,6801.79,3,3,3,No,3,No
+EMP-40274,51,Research & Development,8290.33,9,1,4,No,3,No
+EMP-40275,39,Sales,5004.27,1,2,2,No,3,No
+EMP-40276,28,Research & Development,4645.13,2,3,4,No,3,No
+EMP-40277,48,Research & Development,7312.24,6,3,2,Yes,3,Yes
+EMP-40278,32,Research & Development,7046.89,7,1,2,No,4,No
+EMP-40279,58,Human Resources,7074.3,1,1,3,No,4,Yes
+EMP-40280,29,Sales,6932.16,8,3,3,No,4,No
+EMP-40281,32,Human Resources,5829.19,0,1,2,No,4,No
+EMP-40282,45,Research & Development,6047.31,0,4,4,No,3,Yes
+EMP-40283,51,Research & Development,8827.49,4,1,2,No,3,No
+EMP-40284,51,Research & Development,7374.51,6,4,1,No,3,No
+EMP-40285,36,Research & Development,9039.65,15,3,1,No,3,No
+EMP-40286,56,Sales,7156.41,2,2,4,No,3,No
+EMP-40287,45,Research & Development,6661.9,0,4,4,No,3,Yes
+EMP-40288,29,Sales,4476.13,4,2,3,No,3,No
+EMP-40289,41,Research & Development,5164.13,1,3,1,No,3,No
+EMP-40290,47,Sales,6695.59,2,1,2,No,3,No
+EMP-40291,45,Sales,7780.83,3,4,2,Yes,3,No
+EMP-40292,43,Research & Development,6075.51,0,4,1,No,3,No
+EMP-40293,26,Research & Development,4519.07,3,3,1,No,3,Yes
+EMP-40294,36,Research & Development,5161.7,2,3,3,No,4,No
+EMP-40295,57,Sales,9563.79,6,1,1,No,3,No
+EMP-40296,58,Research & Development,8017.32,5,2,3,Yes,3,No
+EMP-40297,50,Research & Development,6184.22,1,4,4,No,3,Yes
+EMP-40298,36,Sales,6516.42,1,2,4,Yes,3,No
+EMP-40299,48,Research & Development,7196.66,1,4,1,Yes,3,Yes
+EMP-40300,29,Research & Development,5584.44,0,4,1,No,3,No
+EMP-40301,50,Sales,7179.97,5,1,1,No,4,No
+EMP-40302,40,Research & Development,9534.94,19,4,1,No,3,No
+EMP-40303,52,Research & Development,7989.9,5,4,2,No,3,Yes
+EMP-40304,30,Research & Development,6101.08,4,3,2,Yes,3,No
+EMP-40305,31,Sales,5698.76,2,1,4,No,3,Yes
+EMP-40306,58,Research & Development,8276.91,1,3,2,No,3,Yes
+EMP-40307,31,Sales,6439.74,10,4,1,Yes,3,No
+EMP-40308,54,Human Resources,11585.82,17,1,3,No,4,No
+EMP-40309,46,Sales,6272.02,3,4,4,No,3,No
+EMP-40310,25,Research & Development,5263.44,1,1,1,No,3,Yes
+EMP-40311,26,Research & Development,5545.03,5,2,2,No,3,Yes
+EMP-40312,44,Sales,5531.62,0,2,3,No,4,No
+EMP-40313,26,Research & Development,5464.06,5,1,3,No,3,No
+EMP-40314,29,Research & Development,5952.63,8,4,2,No,3,No
+EMP-40315,38,Sales,5564.26,0,1,1,Yes,4,No
+EMP-40316,22,Research & Development,4046.4,1,4,3,No,3,No
+EMP-40317,33,Research & Development,8611.78,12,2,3,Yes,3,Yes
+EMP-40318,56,Sales,10614.03,13,4,2,No,4,No
+EMP-40319,35,Human Resources,7062.89,3,3,3,No,3,No
+EMP-40320,39,Research & Development,6089.8,1,2,3,No,3,No
+EMP-40321,31,Sales,6292.41,4,3,3,Yes,3,No
+EMP-40322,36,Research & Development,6720.06,2,2,4,No,3,No
+EMP-40323,54,Sales,6693.4,1,2,1,Yes,3,No
+EMP-40324,40,Research & Development,5307.05,2,3,1,No,3,No
+EMP-40325,55,Human Resources,8270.06,5,1,2,No,3,No
+EMP-40326,46,Research & Development,5326.42,0,4,1,No,3,No
+EMP-40327,37,Research & Development,7432.36,2,2,3,Yes,3,Yes
+EMP-40328,29,Research & Development,5693.3,0,4,1,No,4,No
+EMP-40329,56,Research & Development,9778.39,6,2,4,No,3,No
+EMP-40330,42,Human Resources,7147.47,5,4,3,No,4,No
+EMP-40331,40,Research & Development,6030.34,0,2,3,No,3,No
+EMP-40332,32,Research & Development,7534.31,11,1,4,Yes,3,No
+EMP-40333,32,Research & Development,5589.75,0,2,4,No,4,No
+EMP-40334,32,Sales,5330.67,4,1,1,No,3,No
+EMP-40335,43,Sales,6164.14,7,2,1,No,3,No
+EMP-40336,42,Human Resources,7135.57,7,4,1,No,3,No
+EMP-40337,48,Research & Development,5466.72,0,3,4,Yes,3,Yes
+EMP-40338,39,Research & Development,9256.76,11,2,1,No,3,Yes
+EMP-40339,59,Sales,11309.41,12,2,2,Yes,4,No
+EMP-40340,51,Research & Development,6738.24,4,1,1,No,3,No
+EMP-40341,54,Human Resources,8345.03,3,4,4,No,4,Yes
+EMP-40342,42,Sales,6430.83,0,1,4,No,3,Yes
+EMP-40343,23,Sales,3898.13,2,4,2,No,4,Yes
+EMP-40344,34,Research & Development,5485.84,2,4,3,Yes,3,No
+EMP-40345,23,Research & Development,4491.9,2,1,2,Yes,4,No
+EMP-40346,52,Sales,7608.8,2,3,4,Yes,3,Yes
+EMP-40347,31,Research & Development,5492.73,5,4,3,Yes,4,No
+EMP-40348,44,Human Resources,5960.68,0,3,2,No,3,No
+EMP-40349,43,Research & Development,5528.44,0,1,2,Yes,3,No
+EMP-40350,50,Research & Development,6784.0,0,3,3,No,3,No
+EMP-40351,54,Research & Development,6689.92,0,4,2,No,4,No
+EMP-40352,52,Research & Development,7088.85,3,1,3,No,3,Yes
+EMP-40353,35,Sales,6922.02,7,3,1,No,3,No
+EMP-40354,31,Sales,7201.63,4,1,3,No,3,No
+EMP-40355,39,Sales,6369.86,4,1,2,Yes,3,Yes
+EMP-40356,32,Sales,5685.4,5,3,1,No,3,No
+EMP-40357,24,Sales,5270.06,2,4,4,No,3,No
+EMP-40358,23,Research & Development,4753.89,2,4,4,No,3,No
+EMP-40359,29,Sales,4220.86,1,4,4,Yes,3,No
+EMP-40360,52,Sales,9498.9,6,4,2,No,4,No
+EMP-40361,29,Research & Development,4608.51,0,2,1,Yes,4,Yes
+EMP-40362,23,Sales,4113.28,0,1,3,No,3,No
+EMP-40363,43,Research & Development,7035.9,4,1,4,No,3,Yes
+EMP-40364,26,Sales,6868.07,5,2,4,No,3,No
+EMP-40365,28,Research & Development,4732.15,4,1,1,No,3,No
+EMP-40366,41,Human Resources,7695.59,7,1,1,No,3,No
+EMP-40367,49,Research & Development,8922.36,5,3,1,No,3,Yes
+EMP-40368,34,Research & Development,6047.24,3,2,2,Yes,3,Yes
+EMP-40369,23,Human Resources,4098.8,2,1,1,No,3,No
+EMP-40370,53,Sales,8368.96,8,1,3,No,3,Yes
+EMP-40371,47,Human Resources,6634.13,1,2,3,Yes,3,No
+EMP-40372,24,Research & Development,5718.48,2,2,4,No,3,No
+EMP-40373,34,Research & Development,5266.4,1,3,3,Yes,4,No
+EMP-40374,42,Research & Development,7105.99,3,3,1,Yes,3,No
+EMP-40375,58,Research & Development,8778.78,10,4,3,No,3,No
+EMP-40376,44,Research & Development,5653.77,2,4,4,No,3,Yes
+EMP-40377,28,Research & Development,4950.32,2,3,2,Yes,3,No
+EMP-40378,38,Research & Development,8652.82,9,1,3,No,3,No
+EMP-40379,49,Sales,7211.32,3,2,4,No,3,Yes
+EMP-40380,51,Research & Development,7503.89,3,3,4,Yes,3,Yes
+EMP-40381,26,Research & Development,5996.85,5,4,1,No,3,No
+EMP-40382,45,Sales,7515.52,3,2,4,No,3,No
+EMP-40383,28,Sales,5623.87,5,4,3,Yes,3,No
+EMP-40384,55,Sales,7312.97,0,1,4,No,3,No
+EMP-40385,54,Research & Development,6321.47,0,1,4,Yes,3,Yes
+EMP-40386,48,Research & Development,8029.96,2,4,1,No,3,No
+EMP-40387,35,Sales,5569.77,3,2,1,No,4,No
+EMP-40388,40,Human Resources,9170.57,16,4,3,Yes,3,No
+EMP-40389,59,Research & Development,11799.8,17,2,4,No,3,No
+EMP-40390,33,Research & Development,7437.87,9,3,2,No,3,No
+EMP-40391,24,Sales,4866.11,1,4,4,No,3,No
+EMP-40392,28,Research & Development,6626.39,7,4,2,No,3,No
+EMP-40393,56,Research & Development,7575.76,5,2,3,Yes,3,Yes
+EMP-40394,46,Human Resources,7648.02,2,3,1,No,4,Yes
+EMP-40395,36,Research & Development,7416.13,6,2,3,No,3,No
+EMP-40396,40,Research & Development,6515.37,0,2,1,No,3,Yes
+EMP-40397,40,Research & Development,5383.0,0,4,1,No,3,No
+EMP-40398,44,Sales,8269.91,8,4,4,No,3,No
+EMP-40399,32,Sales,6428.42,5,2,4,No,4,No

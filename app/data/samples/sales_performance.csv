@@ -1,0 +1,501 @@
+TransactionID,CustomerAge,Region,ProductCategory,Quantity,UnitPrice,DiscountRate,TotalAmount,PaymentMethod,CustomerSatisfaction,ReturnStatus
+TX-10000,56,West,Office Supplies,7,43.71,0.15,260.07,PayPal,10.0,No
+TX-10001,69,East,Home & Garden,4,98.73,0.0,394.92,PayPal,4.1,Yes
+TX-10002,46,East,Office Supplies,8,27.26,0.3,152.66,Debit Card,8.0,No
+TX-10003,32,East,Office Supplies,7,55.87,0.0,391.09,PayPal,8.1,Yes
+TX-10004,60,South,Furniture,5,291.56,0.05,1384.91,Credit Card,5.8,Yes
+TX-10005,25,North,Office Supplies,7,33.5,0.3,164.15,Bank Transfer,8.0,Yes
+TX-10006,38,South,Electronics,3,441.5,0.1,1192.05,PayPal,9.5,No
+TX-10007,56,East,Office Supplies,2,45.39,0.05,86.24,PayPal,3.2,Yes
+TX-10008,36,North,Electronics,6,483.57,0.2,2321.14,Debit Card,8.1,Yes
+TX-10009,40,North,Electronics,2,418.06,0.0,836.12,Debit Card,2.7,No
+TX-10010,28,North,Office Supplies,3,10.39,0.15,26.49,PayPal,5.5,No
+TX-10011,28,North,Office Supplies,6,41.55,0.0,249.3,Credit Card,10.0,No
+TX-10012,41,West,Home & Garden,5,22.36,0.15,95.03,Credit Card,6.2,No
+TX-10013,53,East,Office Supplies,8,16.71,0.3,93.58,Bank Transfer,5.1,Yes
+TX-10014,57,South,Furniture,9,313.58,0.2,2257.78,PayPal,6.8,No
+TX-10015,41,North,Furniture,3,298.93,0.3,627.75,Debit Card,10.0,No
+TX-10016,20,South,Electronics,3,433.21,0.2,1039.7,Credit Card,3.9,No
+TX-10017,39,South,Furniture,3,167.85,0.0,503.55,Bank Transfer,5.3,No
+TX-10018,19,North,Electronics,6,376.13,0.15,1918.26,PayPal,9.9,No
+TX-10019,41,South,Home & Garden,1,52.93,0.3,37.05,Credit Card,10.0,Yes
+TX-10020,61,South,Electronics,7,649.51,0.2,3637.26,PayPal,7.0,No
+TX-10021,47,East,Office Supplies,1,50.35,0.05,47.83,PayPal,5.0,Yes
+TX-10022,55,East,Electronics,5,768.73,0.05,3651.47,Credit Card,10.0,No
+TX-10023,19,North,Home & Garden,8,128.7,0.3,720.72,Credit Card,10.0,No
+TX-10024,38,South,Office Supplies,4,31.64,0.15,107.58,Credit Card,8.4,No
+TX-10025,50,East,Furniture,5,355.13,0.3,1242.96,PayPal,5.7,No
+TX-10026,29,South,Electronics,4,406.32,0.0,1625.28,PayPal,7.1,No
+TX-10027,39,West,Furniture,4,314.62,0.2,1006.78,Bank Transfer,6.9,No
+TX-10028,61,East,Electronics,8,688.61,0.0,5508.88,Debit Card,7.8,No
+TX-10029,42,North,Clothing,2,78.67,0.05,149.47,PayPal,9.8,No
+TX-10030,66,North,Electronics,1,731.23,0.2,584.98,Debit Card,8.8,No
+TX-10031,44,East,Electronics,3,423.03,0.3,888.36,Credit Card,5.3,No
+TX-10032,59,North,Electronics,9,546.04,0.0,4914.36,PayPal,9.7,No
+TX-10033,45,East,Office Supplies,4,52.69,0.1,189.68,Bank Transfer,7.8,No
+TX-10034,33,West,Furniture,5,182.42,0.15,775.28,Bank Transfer,8.4,No
+TX-10035,32,East,Electronics,2,545.67,0.15,927.64,Debit Card,9.8,No
+TX-10036,64,South,Clothing,4,124.46,0.1,448.06,Credit Card,5.2,Yes
+TX-10037,68,East,Office Supplies,2,57.57,0.05,109.38,Debit Card,7.1,No
+TX-10038,61,South,Office Supplies,2,59.74,0.2,95.58,Credit Card,6.2,No
+TX-10039,69,South,Office Supplies,4,45.59,0.15,155.01,Bank Transfer,4.4,No
+TX-10040,20,West,Office Supplies,6,59.06,0.1,318.92,Debit Card,7.8,No
+TX-10041,54,South,Furniture,7,156.59,0.3,767.29,Bank Transfer,10.0,No
+TX-10042,68,West,Electronics,3,576.16,0.1,1555.63,Bank Transfer,3.9,No
+TX-10043,24,West,Electronics,3,129.17,0.05,368.13,Credit Card,7.1,No
+TX-10044,38,North,Clothing,6,28.65,0.05,163.3,Debit Card,8.4,No
+TX-10045,26,North,Home & Garden,3,104.28,0.0,312.84,Debit Card,7.4,No
+TX-10046,56,North,Office Supplies,2,41.12,0.15,69.9,Bank Transfer,7.0,Yes
+TX-10047,35,North,Electronics,8,149.88,0.0,1199.04,Bank Transfer,4.9,Yes
+TX-10048,21,North,Furniture,5,205.38,0.1,3234.735,Credit Card,7.6,No
+TX-10049,42,East,Office Supplies,1,49.63,0.2,39.7,PayPal,5.8,No
+TX-10050,31,North,Electronics,3,616.26,0.2,1479.02,PayPal,3.3,No
+TX-10051,67,South,Electronics,8,347.28,0.05,2639.33,Bank Transfer,9.4,Yes
+TX-10052,26,West,Furniture,4,188.59,0.2,603.49,PayPal,8.9,No
+TX-10053,43,North,Furniture,7,424.75,0.2,2378.6,PayPal,7.3,No
+TX-10054,19,West,Electronics,2,642.26,0.2,1027.62,PayPal,7.6,No
+TX-10055,37,North,Electronics,7,562.96,0.1,3546.65,PayPal,9.1,No
+TX-10056,45,North,Electronics,5,229.64,0.2,918.56,Bank Transfer,7.6,No
+TX-10057,64,East,Furniture,5,122.12,0.3,427.42,PayPal,8.8,No
+TX-10058,24,East,Electronics,6,168.88,0.2,810.62,PayPal,6.7,No
+TX-10059,61,West,Electronics,9,562.21,0.2,4047.91,Credit Card,9.6,No
+TX-10060,25,East,Clothing,6,105.37,0.0,632.22,Bank Transfer,7.8,No
+TX-10061,64,West,Electronics,8,285.53,0.1,2055.82,Debit Card,7.5,No
+TX-10062,52,North,Furniture,7,339.84,0.05,2259.94,Debit Card,4.9,No
+TX-10063,31,North,Electronics,9,157.52,0.0,1417.68,Credit Card,7.7,No
+TX-10064,34,East,Electronics,4,777.5,0.15,2643.5,Credit Card,5.7,No
+TX-10065,53,West,Electronics,2,306.81,0.1,552.26,Bank Transfer,6.1,No
+TX-10066,67,West,Furniture,7,225.99,0.3,1107.35,Debit Card,5.7,No
+TX-10067,57,South,Clothing,6,124.58,0.1,672.73,PayPal,,No
+TX-10068,21,South,Clothing,1,120.47,,102.4,Credit Card,10.0,No
+TX-10069,19,East,Office Supplies,9,56.31,0.15,430.77,Debit Card,9.6,No
+TX-10070,23,South,Furniture,9,344.19,0.15,2633.05,Bank Transfer,10.0,No
+TX-10071,59,West,Electronics,2,530.51,0.05,1007.97,PayPal,5.0,No
+TX-10072,21,West,Electronics,3,642.24,0.2,1541.38,Bank Transfer,7.3,No
+TX-10073,46,South,Clothing,5,121.65,0.1,547.43,Credit Card,4.9,No
+TX-10074,35,East,Electronics,5,471.21,0.2,1884.84,Debit Card,5.9,No
+TX-10075,43,East,Electronics,1,129.37,0.2,103.5,Debit Card,5.5,Yes
+TX-10076,61,North,Electronics,8,777.94,0.3,4356.46,Debit Card,9.4,No
+TX-10077,51,West,Electronics,8,659.1,0.15,4481.88,Debit Card,6.5,No
+TX-10078,27,South,Electronics,4,304.98,0.05,1158.92,PayPal,9.1,No
+TX-10079,53,West,Furniture,7,175.31,0.3,859.02,PayPal,8.3,No
+TX-10080,31,South,Office Supplies,3,43.12,0.0,129.36,Bank Transfer,10.0,No
+TX-10081,48,West,Clothing,6,42.08,0.05,239.86,PayPal,4.5,No
+TX-10082,65,South,Clothing,9,45.35,0.2,326.52,Credit Card,9.5,No
+TX-10083,32,North,Office Supplies,1,29.89,0.05,28.4,Credit Card,9.3,No
+TX-10084,25,West,Electronics,5,559.54,0.15,2378.04,Debit Card,5.4,No
+TX-10085,31,North,Office Supplies,4,59.66,0.0,238.64,Credit Card,9.0,No
+TX-10086,40,South,Furniture,8,216.55,0.15,1472.54,Bank Transfer,7.8,Yes
+TX-10087,57,West,Electronics,1,749.66,0.0,749.66,PayPal,6.8,Yes
+TX-10088,38,West,Furniture,9,235.01,0.3,1480.56,PayPal,5.7,No
+TX-10089,33,East,Office Supplies,6,29.62,0.2,142.18,PayPal,5.9,No
+TX-10090,62,East,Furniture,4,106.27,0.0,425.08,Credit Card,10.0,No
+TX-10091,35,South,Office Supplies,9,55.92,0.0,503.28,PayPal,7.2,Yes
+TX-10092,64,North,Electronics,5,529.06,0.0,2645.3,Debit Card,8.6,No
+TX-10093,41,South,Home & Garden,5,81.61,0.05,387.65,Debit Card,5.8,No
+TX-10094,43,East,Clothing,5,113.13,0.3,395.96,Debit Card,5.8,No
+TX-10095,42,East,Electronics,1,185.05,0.05,175.8,Credit Card,9.1,No
+TX-10096,62,East,Clothing,1,46.29,0.2,37.03,PayPal,4.8,No
+TX-10097,58,East,Office Supplies,8,38.2,0.0,305.6,Credit Card,6.5,No
+TX-10098,46,North,Clothing,8,51.4,0.3,287.84,PayPal,7.3,No
+TX-10099,32,South,Clothing,6,47.94,0.3,201.35,Bank Transfer,7.4,No
+TX-10100,62,North,Office Supplies,4,22.02,0.1,79.27,Bank Transfer,6.9,No
+TX-10101,18,South,Electronics,2,702.96,0.2,1124.74,Credit Card,,No
+TX-10102,42,South,Electronics,2,692.56,0.3,969.58,Debit Card,8.4,No
+TX-10103,24,West,Office Supplies,9,15.09,0.0,135.81,Credit Card,8.5,No
+TX-10104,26,South,Furniture,5,124.61,0.0,623.05,Debit Card,5.4,No
+TX-10105,41,North,Electronics,4,628.53,0.3,1759.88,PayPal,6.7,No
+TX-10106,18,North,Electronics,1,422.38,0.05,401.26,Debit Card,9.4,No
+TX-10107,61,East,Clothing,7,126.84,0.2,710.3,Debit Card,8.8,No
+TX-10108,25,East,Home & Garden,3,105.74,0.0,317.22,PayPal,4.7,No
+TX-10109,41,North,Office Supplies,6,53.34,0.3,224.03,Bank Transfer,7.8,No
+TX-10110,28,North,Electronics,5,559.31,0.0,2796.55,PayPal,3.6,No
+TX-10111,68,East,Electronics,5,224.2,0.3,784.7,Credit Card,7.3,Yes
+TX-10112,34,North,Electronics,5,481.52,0.2,1926.08,Credit Card,10.0,No
+TX-10113,25,West,Home & Garden,1,142.08,0.3,99.46,Credit Card,5.5,No
+TX-10114,52,East,Electronics,1,756.17,0.1,680.55,Credit Card,5.7,No
+TX-10115,52,North,Furniture,3,125.51,0.3,263.57,Credit Card,8.6,No
+TX-10116,50,North,Electronics,4,215.37,0.3,603.04,Bank Transfer,4.4,No
+TX-10117,22,West,Furniture,5,206.97,0.2,827.88,Bank Transfer,6.1,No
+TX-10118,59,South,Furniture,2,349.79,0.3,489.71,Debit Card,8.3,No
+TX-10119,56,South,Clothing,8,48.43,0.2,309.95,Credit Card,6.1,No
+TX-10120,58,West,Electronics,2,249.46,0.1,449.03,PayPal,6.8,No
+TX-10121,45,West,Electronics,9,454.1,0.2,3269.52,Credit Card,8.5,No
+TX-10122,24,West,Electronics,2,688.49,0.0,1376.98,Bank Transfer,,No
+TX-10123,26,East,Home & Garden,9,125.94,0.2,906.77,Credit Card,7.7,No
+TX-10124,25,South,Clothing,7,121.14,0.1,763.18,Bank Transfer,6.6,No
+TX-10125,29,North,Furniture,8,193.34,0.15,1314.71,Debit Card,,No
+TX-10126,51,East,Furniture,2,371.92,0.3,520.69,Debit Card,7.0,No
+TX-10127,50,East,Furniture,7,245.18,0.2,1373.01,Debit Card,8.0,No
+TX-10128,65,South,Electronics,6,495.52,0.3,2081.18,Bank Transfer,6.3,No
+TX-10129,40,West,Home & Garden,4,67.89,0.05,257.98,Credit Card,6.9,No
+TX-10130,41,North,Office Supplies,7,52.75,0.0,369.25,Credit Card,5.4,No
+TX-10131,54,South,Office Supplies,4,20.35,0.0,81.4,PayPal,7.1,No
+TX-10132,52,North,Office Supplies,2,13.56,0.05,25.76,Bank Transfer,5.7,No
+TX-10133,61,South,Electronics,7,212.05,0.05,1410.13,PayPal,5.2,Yes
+TX-10134,57,North,Electronics,8,423.09,0.2,2707.78,Debit Card,7.7,No
+TX-10135,39,North,Furniture,2,217.33,0.05,412.93,Credit Card,7.6,No
+TX-10136,44,North,Electronics,5,272.68,0.15,1158.89,Bank Transfer,8.6,No
+TX-10137,52,East,Furniture,1,341.07,0.3,238.75,PayPal,,No
+TX-10138,18,East,Electronics,7,794.27,0.3,3891.92,PayPal,7.9,No
+TX-10139,52,East,Office Supplies,8,26.61,0.1,191.59,PayPal,8.2,Yes
+TX-10140,54,West,Electronics,6,381.05,0.05,2171.98,Credit Card,8.0,No
+TX-10141,64,South,Office Supplies,5,48.56,0.05,230.66,Credit Card,5.7,No
+TX-10142,31,North,Furniture,6,132.76,0.15,677.08,Credit Card,7.5,No
+TX-10143,20,West,Electronics,2,488.56,0.0,977.12,Bank Transfer,7.9,No
+TX-10144,18,North,Furniture,1,207.97,0.0,207.97,Credit Card,7.2,No
+TX-10145,22,West,Office Supplies,7,36.95,0.3,181.06,Bank Transfer,3.4,No
+TX-10146,43,North,Furniture,7,89.42,0.3,438.16,PayPal,7.5,No
+TX-10147,31,West,Home & Garden,2,52.37,0.2,83.79,PayPal,10.0,No
+TX-10148,56,North,Furniture,2,315.65,,536.6,Debit Card,6.6,No
+TX-10149,44,West,Electronics,1,487.96,0.1,439.16,Credit Card,5.9,Yes
+TX-10150,26,South,Electronics,8,103.66,0.1,746.35,PayPal,7.9,No
+TX-10151,32,West,Electronics,8,632.69,0.15,4302.29,Credit Card,7.8,No
+TX-10152,32,North,Furniture,1,195.15,0.1,175.64,Bank Transfer,9.3,Yes
+TX-10153,43,East,Electronics,8,622.01,0.0,4976.08,PayPal,4.9,No
+TX-10154,59,West,Office Supplies,9,12.73,0.1,103.11,Credit Card,8.5,No
+TX-10155,30,South,Furniture,4,214.9,0.1,773.64,PayPal,,No
+TX-10156,68,East,Office Supplies,1,21.31,0.15,18.11,PayPal,6.9,No
+TX-10157,49,East,Clothing,1,51.39,0.15,43.68,Credit Card,7.8,No
+TX-10158,56,South,Electronics,3,204.22,0.1,551.39,PayPal,9.1,No
+TX-10159,66,East,Electronics,5,313.92,0.05,1491.12,PayPal,8.8,No
+TX-10160,69,East,Furniture,5,132.0,0.15,561.0,PayPal,5.1,No
+TX-10161,49,West,Office Supplies,9,46.47,0.2,334.58,PayPal,8.7,No
+TX-10162,21,North,Furniture,2,90.19,0.2,144.3,Bank Transfer,7.1,No
+TX-10163,47,North,Office Supplies,2,21.21,0.0,42.42,PayPal,7.3,No
+TX-10164,54,West,Electronics,6,605.45,0.1,3269.43,Debit Card,7.3,No
+TX-10165,40,West,Clothing,9,60.66,0.05,518.64,PayPal,6.9,No
+TX-10166,56,South,Clothing,1,105.06,0.0,105.06,Credit Card,9.3,No
+TX-10167,62,East,Furniture,9,91.45,0.1,740.75,Debit Card,7.0,Yes
+TX-10168,32,North,Electronics,9,388.84,0.15,2974.63,Bank Transfer,5.2,No
+TX-10169,60,North,Furniture,9,139.21,0.2,1002.31,Debit Card,6.5,No
+TX-10170,46,South,Office Supplies,5,45.63,0.3,159.7,Debit Card,7.5,Yes
+TX-10171,53,South,Electronics,9,533.71,0.05,4563.22,Debit Card,9.4,No
+TX-10172,30,East,Home & Garden,4,25.06,0.3,70.17,Credit Card,8.3,No
+TX-10173,49,North,Electronics,2,655.94,0.2,1049.5,Credit Card,5.7,No
+TX-10174,24,West,Home & Garden,6,100.54,0.3,422.27,Credit Card,10.0,No
+TX-10175,68,West,Office Supplies,4,50.33,0.15,171.12,Bank Transfer,7.7,No
+TX-10176,39,East,Electronics,6,436.68,0.1,2358.07,Credit Card,9.5,No
+TX-10177,45,South,Office Supplies,3,47.71,0.15,121.66,Credit Card,6.9,Yes
+TX-10178,19,South,Clothing,6,96.3,0.3,404.46,Debit Card,8.2,No
+TX-10179,59,West,Furniture,2,303.09,0.15,515.25,Credit Card,8.7,No
+TX-10180,62,East,Clothing,2,148.79,0.2,238.06,PayPal,9.4,No
+TX-10181,23,North,Furniture,9,444.08,0.05,3796.88,Credit Card,9.1,No
+TX-10182,45,West,Furniture,7,186.71,0.15,1110.92,Bank Transfer,8.8,No
+TX-10183,45,West,Clothing,3,111.96,0.2,268.7,Bank Transfer,6.6,No
+TX-10184,61,West,Electronics,1,663.49,0.05,630.32,PayPal,6.2,No
+TX-10185,61,East,Office Supplies,8,49.03,0.1,353.02,Bank Transfer,7.8,No
+TX-10186,37,East,Electronics,6,677.53,0.3,2845.63,Bank Transfer,8.9,No
+TX-10187,47,South,Home & Garden,7,140.66,0.1,886.16,Debit Card,6.8,No
+TX-10188,28,West,Home & Garden,9,140.79,0.0,1267.11,PayPal,9.1,No
+TX-10189,45,West,Electronics,5,140.99,0.2,563.96,Debit Card,9.8,No
+TX-10190,42,North,Furniture,1,280.43,0.05,266.41,Debit Card,5.6,No
+TX-10191,56,North,Home & Garden,7,47.51,0.15,282.68,Credit Card,5.7,No
+TX-10192,50,South,Electronics,5,595.38,0.1,2679.21,PayPal,6.9,No
+TX-10193,18,West,Furniture,3,242.96,0.05,692.44,Credit Card,7.8,No
+TX-10194,44,West,Home & Garden,9,104.44,0.2,751.97,Credit Card,6.3,No
+TX-10195,69,North,Electronics,1,408.14,0.0,408.14,Debit Card,9.6,No
+TX-10196,30,East,Furniture,1,152.01,0.1,136.81,Bank Transfer,8.0,No
+TX-10197,58,South,Electronics,1,329.73,0.3,230.81,PayPal,7.3,No
+TX-10198,20,West,Home & Garden,3,26.94,0.05,76.78,Bank Transfer,4.6,No
+TX-10199,56,West,Home & Garden,6,79.12,0.3,332.3,Debit Card,4.8,No
+TX-10200,23,West,Home & Garden,3,107.72,0.05,307.0,Debit Card,7.7,No
+TX-10201,25,South,Office Supplies,8,45.72,0.05,347.47,Debit Card,3.4,Yes
+TX-10202,44,South,Clothing,2,68.51,0.2,109.62,Debit Card,9.0,Yes
+TX-10203,26,North,Clothing,9,142.42,0.2,1025.42,Debit Card,6.9,No
+TX-10204,54,North,Office Supplies,3,44.73,0.2,107.35,Debit Card,10.0,No
+TX-10205,50,West,Clothing,5,85.05,0.15,361.46,Bank Transfer,10.0,No
+TX-10206,68,West,Electronics,8,394.87,0.05,3001.01,Credit Card,6.9,Yes
+TX-10207,59,West,Furniture,2,260.89,0.1,469.6,Bank Transfer,7.0,Yes
+TX-10208,61,West,Electronics,6,649.96,0.3,2729.83,PayPal,9.0,No
+TX-10209,41,East,Electronics,5,182.84,0.2,731.36,Bank Transfer,10.0,No
+TX-10210,32,East,Electronics,9,386.93,,2785.9,Debit Card,4.3,No
+TX-10211,49,West,Furniture,5,310.66,0.3,1087.31,Bank Transfer,4.0,No
+TX-10212,49,West,Office Supplies,2,58.93,0.3,82.5,Credit Card,6.1,No
+TX-10213,41,North,Furniture,5,309.64,0.05,1470.79,PayPal,8.2,Yes
+TX-10214,58,South,Electronics,4,511.44,0.2,1636.61,Bank Transfer,8.1,No
+TX-10215,69,North,Office Supplies,7,46.35,0.3,227.11,Credit Card,9.1,Yes
+TX-10216,66,West,Office Supplies,6,38.1,0.15,194.31,Bank Transfer,5.0,No
+TX-10217,66,East,Clothing,2,128.86,0.15,219.06,PayPal,3.0,No
+TX-10218,69,North,Office Supplies,5,34.81,0.2,139.24,Bank Transfer,8.7,No
+TX-10219,29,East,Furniture,7,164.27,0.3,804.92,Debit Card,5.7,No
+TX-10220,56,East,Clothing,7,121.28,0.05,806.51,Bank Transfer,3.6,No
+TX-10221,19,South,Furniture,5,416.5,0.05,1978.38,Credit Card,7.5,No
+TX-10222,20,North,Electronics,9,462.66,0.05,3955.74,Bank Transfer,8.6,No
+TX-10223,66,East,Electronics,4,309.11,0.0,4327.54,Credit Card,7.0,No
+TX-10224,54,South,Clothing,3,124.37,0.2,298.49,PayPal,6.4,No
+TX-10225,66,East,Electronics,4,281.51,0.05,1069.74,Bank Transfer,6.9,No
+TX-10226,34,South,Clothing,5,89.67,0.15,381.1,PayPal,6.5,No
+TX-10227,66,West,Office Supplies,6,45.18,0.3,189.76,PayPal,4.8,No
+TX-10228,19,East,Home & Garden,3,72.25,0.1,195.08,Bank Transfer,5.9,No
+TX-10229,19,East,Clothing,2,39.98,0.1,71.96,Credit Card,8.1,No
+TX-10230,45,West,Home & Garden,4,94.44,0.05,358.87,PayPal,7.8,No
+TX-10231,40,South,Office Supplies,5,45.24,0.1,203.58,PayPal,7.5,No
+TX-10232,54,North,Clothing,4,139.77,0.1,503.17,Bank Transfer,5.4,No
+TX-10233,49,North,Office Supplies,3,37.32,0.0,111.96,Bank Transfer,6.9,No
+TX-10234,50,East,Office Supplies,8,58.35,0.15,396.78,Bank Transfer,3.3,No
+TX-10235,18,East,Furniture,4,258.86,0.15,880.12,Bank Transfer,7.5,No
+TX-10236,36,East,Clothing,2,26.76,0.0,53.52,Bank Transfer,9.8,No
+TX-10237,19,North,Home & Garden,2,24.13,0.0,48.26,Debit Card,4.5,No
+TX-10238,61,North,Clothing,1,75.03,0.1,67.53,Bank Transfer,6.1,Yes
+TX-10239,43,North,Office Supplies,4,18.96,0.2,60.67,Credit Card,7.8,No
+TX-10240,49,South,Office Supplies,9,50.0,0.3,315.0,PayPal,9.5,Yes
+TX-10241,23,East,Furniture,7,361.87,0.3,1773.16,Credit Card,6.4,No
+TX-10242,49,South,Electronics,7,194.75,0.1,1226.92,Credit Card,6.0,No
+TX-10243,21,South,Electronics,7,625.96,0.3,3067.2,Debit Card,3.7,No
+TX-10244,28,West,Office Supplies,8,53.26,0.0,426.08,Bank Transfer,7.4,No
+TX-10245,34,South,Electronics,1,769.63,0.15,654.19,PayPal,10.0,No
+TX-10246,55,South,Electronics,8,148.27,0.3,830.31,Credit Card,7.7,Yes
+TX-10247,41,East,Electronics,4,139.94,0.1,503.78,Bank Transfer,7.2,No
+TX-10248,22,South,Electronics,4,297.53,0.2,3332.35,Bank Transfer,7.8,No
+TX-10249,69,East,Electronics,4,283.19,0.1,1019.48,Debit Card,7.2,No
+TX-10250,51,West,Home & Garden,6,124.34,0.05,708.74,Debit Card,5.7,No
+TX-10251,23,West,Office Supplies,7,22.52,0.1,141.88,Debit Card,8.7,No
+TX-10252,39,North,Office Supplies,6,41.24,0.0,247.44,PayPal,7.6,No
+TX-10253,28,West,Furniture,1,154.18,0.15,131.05,Credit Card,7.2,Yes
+TX-10254,65,South,Electronics,8,631.58,0.15,4294.74,Debit Card,5.4,No
+TX-10255,33,North,Home & Garden,7,146.54,0.3,718.05,Debit Card,9.5,No
+TX-10256,50,South,Clothing,6,80.45,0.0,482.7,Debit Card,8.4,Yes
+TX-10257,26,West,Electronics,6,145.76,0.05,830.83,Credit Card,6.2,No
+TX-10258,23,South,Office Supplies,5,12.59,0.0,62.95,Credit Card,9.0,No
+TX-10259,33,South,Clothing,6,63.59,0.1,343.39,Debit Card,6.3,No
+TX-10260,46,East,Home & Garden,9,28.71,0.0,258.39,Debit Card,5.8,Yes
+TX-10261,20,North,Office Supplies,9,25.34,0.0,228.06,Bank Transfer,5.8,No
+TX-10262,37,North,Furniture,8,268.86,0.05,2043.34,Debit Card,4.0,No
+TX-10263,53,North,Electronics,9,472.69,0.1,3828.79,PayPal,8.0,No
+TX-10264,36,North,Home & Garden,8,141.94,0.2,908.42,PayPal,3.9,No
+TX-10265,43,North,Electronics,8,343.14,0.2,2196.1,Debit Card,5.0,No
+TX-10266,20,North,Home & Garden,1,70.13,0.15,59.61,Credit Card,3.5,No
+TX-10267,36,East,Furniture,5,334.46,0.3,1170.61,Bank Transfer,7.0,No
+TX-10268,37,North,Furniture,4,347.4,0.0,1389.6,Credit Card,6.9,No
+TX-10269,49,South,Office Supplies,2,24.29,0.15,41.29,Debit Card,6.6,No
+TX-10270,24,West,Electronics,8,492.12,0.05,3740.11,PayPal,5.3,No
+TX-10271,69,South,Electronics,3,755.78,0.2,1813.87,Bank Transfer,5.1,No
+TX-10272,58,East,Electronics,4,136.58,0.0,546.32,Credit Card,8.0,No
+TX-10273,50,North,Electronics,7,393.16,0.05,2614.51,Credit Card,6.2,No
+TX-10274,57,North,Clothing,9,39.15,0.3,246.64,Debit Card,7.8,No
+TX-10275,56,North,Office Supplies,2,57.22,0.05,108.72,Bank Transfer,5.6,No
+TX-10276,35,North,Electronics,3,786.91,0.0,2360.73,PayPal,7.5,No
+TX-10277,57,North,Home & Garden,4,145.81,0.3,408.27,Debit Card,9.5,No
+TX-10278,18,North,Clothing,1,77.17,0.05,73.31,Bank Transfer,8.3,No
+TX-10279,28,North,Home & Garden,7,56.19,0.3,275.33,Credit Card,6.5,No
+TX-10280,45,North,Home & Garden,2,123.78,0.0,247.56,Debit Card,7.7,No
+TX-10281,42,South,Electronics,5,424.75,0.0,2123.75,Credit Card,6.8,No
+TX-10282,67,North,Office Supplies,1,15.07,0.3,10.55,Credit Card,7.2,No
+TX-10283,40,South,Clothing,3,50.23,0.1,135.62,Debit Card,6.6,No
+TX-10284,48,South,Furniture,2,388.63,0.15,660.67,Debit Card,6.9,No
+TX-10285,47,East,Electronics,1,179.87,0.05,170.88,Debit Card,7.6,No
+TX-10286,59,North,Clothing,7,66.19,0.05,440.16,Debit Card,5.4,No
+TX-10287,52,East,Electronics,5,257.72,0.1,1159.74,Debit Card,5.4,No
+TX-10288,24,East,Electronics,1,275.68,0.1,868.385,Credit Card,4.7,No
+TX-10289,33,North,Office Supplies,6,18.97,0.1,102.44,PayPal,4.3,No
+TX-10290,43,West,Furniture,5,363.46,0.2,1453.84,PayPal,5.0,No
+TX-10291,65,West,Furniture,3,392.99,0.2,943.18,Debit Card,7.5,No
+TX-10292,69,North,Electronics,7,180.34,0.3,883.67,Credit Card,5.6,No
+TX-10293,66,North,Clothing,9,132.41,0.2,953.35,PayPal,8.1,No
+TX-10294,19,West,Electronics,9,605.97,0.0,5453.73,PayPal,7.3,No
+TX-10295,18,East,Electronics,9,147.37,0.3,928.43,PayPal,3.7,No
+TX-10296,65,North,Clothing,2,82.99,0.05,157.68,Credit Card,8.4,No
+TX-10297,29,North,Home & Garden,3,59.31,0.15,151.24,Debit Card,8.7,Yes
+TX-10298,22,South,Clothing,7,93.24,0.0,652.68,Debit Card,5.4,No
+TX-10299,54,South,Clothing,5,124.49,0.05,591.33,Debit Card,8.0,No
+TX-10300,49,East,Furniture,2,121.07,0.05,230.03,Bank Transfer,5.7,No
+TX-10301,26,South,Furniture,3,379.05,0.3,796.0,Bank Transfer,7.4,No
+TX-10302,58,South,Electronics,6,761.99,0.1,4114.75,Bank Transfer,4.9,No
+TX-10303,52,East,Office Supplies,7,42.84,0.1,269.89,Credit Card,4.0,No
+TX-10304,36,North,Office Supplies,9,58.43,0.0,525.87,PayPal,6.5,No
+TX-10305,65,North,Electronics,1,423.61,0.1,381.25,PayPal,7.0,No
+TX-10306,33,East,Furniture,7,190.84,0.05,1269.09,Credit Card,6.5,No
+TX-10307,20,West,Office Supplies,8,13.78,0.1,99.22,Credit Card,5.1,No
+TX-10308,37,South,Electronics,3,481.8,0.2,1156.32,Debit Card,6.5,No
+TX-10309,41,South,Electronics,4,143.59,0.1,516.92,Debit Card,7.7,No
+TX-10310,50,North,Furniture,6,341.62,0.05,1947.23,Bank Transfer,7.1,Yes
+TX-10311,41,South,Electronics,7,664.48,0.3,3255.95,Bank Transfer,7.5,No
+TX-10312,69,South,Clothing,4,74.42,0.0,297.68,Credit Card,6.0,No
+TX-10313,28,North,Office Supplies,8,42.43,0.15,288.52,Bank Transfer,9.3,No
+TX-10314,66,North,Office Supplies,5,23.37,0.1,105.16,PayPal,5.1,No
+TX-10315,25,South,Furniture,1,165.98,0.05,157.68,Credit Card,8.1,No
+TX-10316,53,North,Clothing,4,106.74,0.15,362.92,Credit Card,9.3,No
+TX-10317,55,South,Office Supplies,3,22.54,0.15,57.48,PayPal,8.1,No
+TX-10318,57,North,Furniture,9,423.81,0.2,3051.43,Debit Card,6.8,No
+TX-10319,37,South,Furniture,8,229.89,0.15,1563.25,Debit Card,6.2,No
+TX-10320,52,North,Electronics,1,463.57,0.3,324.5,PayPal,9.1,No
+TX-10321,65,West,Clothing,6,129.21,0.05,736.5,PayPal,4.6,No
+TX-10322,42,East,Clothing,9,148.63,0.05,1270.79,Bank Transfer,5.5,No
+TX-10323,52,East,Furniture,7,163.63,0.1,1030.87,Credit Card,6.5,No
+TX-10324,42,East,Clothing,4,68.29,0.1,245.84,Bank Transfer,9.4,No
+TX-10325,46,South,Clothing,1,45.37,0.1,40.83,PayPal,7.9,No
+TX-10326,35,North,Furniture,2,303.29,0.3,424.61,Bank Transfer,5.5,No
+TX-10327,63,South,Clothing,5,116.41,0.15,494.74,PayPal,6.6,Yes
+TX-10328,35,East,Furniture,5,319.69,0.15,1358.68,Bank Transfer,6.1,Yes
+TX-10329,19,East,Furniture,8,125.48,0.2,803.07,Bank Transfer,5.9,No
+TX-10330,52,South,Furniture,6,408.8,0.3,1716.96,Debit Card,9.0,No
+TX-10331,33,North,Clothing,8,66.98,0.1,482.26,PayPal,4.7,No
+TX-10332,58,North,Electronics,2,736.45,0.0,1472.9,Bank Transfer,10.0,No
+TX-10333,53,South,Clothing,3,72.88,0.2,174.91,Credit Card,8.7,No
+TX-10334,50,East,Clothing,6,62.67,0.0,376.02,Bank Transfer,9.2,No
+TX-10335,21,East,Electronics,3,173.83,0.15,443.27,Bank Transfer,6.4,No
+TX-10336,50,South,Clothing,6,119.12,0.2,571.78,Credit Card,6.9,No
+TX-10337,31,West,Electronics,6,675.47,0.2,3242.26,PayPal,4.6,No
+TX-10338,38,East,Office Supplies,2,22.66,0.05,43.05,Debit Card,6.3,No
+TX-10339,65,North,Furniture,7,384.34,0.15,2286.82,Debit Card,8.1,No
+TX-10340,37,North,Electronics,2,775.13,0.15,1317.72,Debit Card,9.5,No
+TX-10341,25,North,Clothing,6,93.8,0.3,393.96,Credit Card,5.2,No
+TX-10342,24,North,Clothing,1,95.31,0.2,76.25,Bank Transfer,6.5,No
+TX-10343,20,North,Office Supplies,3,19.43,0.15,49.55,PayPal,6.9,No
+TX-10344,34,North,Electronics,2,655.0,0.2,1048.0,Bank Transfer,4.7,No
+TX-10345,50,North,Electronics,7,504.32,0.3,2471.17,Debit Card,8.3,Yes
+TX-10346,65,North,Furniture,4,263.78,0.3,738.58,Bank Transfer,5.9,No
+TX-10347,29,West,Home & Garden,8,68.38,0.05,519.69,Credit Card,6.8,Yes
+TX-10348,68,North,Furniture,6,129.52,0.2,621.7,Credit Card,6.4,No
+TX-10349,39,South,Electronics,4,740.56,0.15,2517.9,PayPal,5.8,No
+TX-10350,39,South,Furniture,5,100.1,0.15,425.42,PayPal,7.2,No
+TX-10351,63,West,Office Supplies,9,55.73,,401.26,Debit Card,6.8,No
+TX-10352,47,North,Clothing,7,56.22,0.2,314.83,PayPal,6.5,Yes
+TX-10353,55,South,Electronics,9,655.28,0.2,4718.02,Bank Transfer,5.9,No
+TX-10354,55,West,Clothing,7,43.77,0.1,275.75,Credit Card,7.8,No
+TX-10355,62,West,Office Supplies,1,46.17,0.15,39.24,Credit Card,10.0,No
+TX-10356,68,West,Home & Garden,8,57.14,0.3,319.98,Credit Card,7.5,No
+TX-10357,25,North,Office Supplies,4,39.47,0.15,134.2,PayPal,9.0,No
+TX-10358,44,North,Furniture,3,103.2,0.1,278.64,Credit Card,4.7,Yes
+TX-10359,44,East,Home & Garden,7,94.26,0.2,527.86,Credit Card,7.5,No
+TX-10360,51,West,Electronics,3,241.41,,688.02,Credit Card,5.2,No
+TX-10361,38,East,Home & Garden,8,68.69,0.2,439.62,Debit Card,4.5,No
+TX-10362,47,East,Furniture,6,354.13,0.2,1699.82,Debit Card,5.9,No
+TX-10363,50,North,Electronics,5,558.0,0.1,2511.0,PayPal,9.3,No
+TX-10364,45,East,Office Supplies,4,53.87,0.15,183.16,Credit Card,8.9,No
+TX-10365,64,North,Furniture,8,213.29,0.2,1365.06,PayPal,7.6,No
+TX-10366,50,South,Electronics,8,530.71,0.15,3608.83,Credit Card,4.4,No
+TX-10367,22,South,Furniture,1,391.8,0.0,391.8,Credit Card,6.8,No
+TX-10368,65,South,Office Supplies,9,20.72,0.3,130.54,Credit Card,7.7,No
+TX-10369,36,North,Furniture,5,371.91,0.15,1580.62,PayPal,,No
+TX-10370,21,North,Electronics,4,453.64,0.05,1723.83,PayPal,3.9,No
+TX-10371,52,East,Clothing,6,48.37,0.3,203.15,Credit Card,5.6,No
+TX-10372,66,North,Home & Garden,6,133.63,0.05,761.69,Bank Transfer,7.1,No
+TX-10373,34,East,Home & Garden,2,52.46,0.2,83.94,PayPal,8.2,No
+TX-10374,61,North,Furniture,8,436.71,0.3,2445.58,Debit Card,3.2,No
+TX-10375,45,South,Electronics,7,544.27,0.15,3238.41,PayPal,6.9,No
+TX-10376,47,South,Clothing,1,133.19,0.3,93.23,Credit Card,7.5,Yes
+TX-10377,46,North,Electronics,5,717.35,0.2,2869.4,Bank Transfer,8.7,No
+TX-10378,63,South,Electronics,6,399.24,0.1,2155.9,Credit Card,8.4,No
+TX-10379,23,North,Office Supplies,4,50.25,0.05,190.95,Debit Card,8.2,No
+TX-10380,52,North,Office Supplies,2,51.15,0.2,81.84,PayPal,5.8,No
+TX-10381,58,West,Clothing,4,79.58,,286.49,PayPal,3.8,No
+TX-10382,54,South,Furniture,1,141.77,0.3,99.24,Credit Card,6.5,No
+TX-10383,41,West,Office Supplies,7,20.01,0.3,98.05,Credit Card,9.0,No
+TX-10384,46,North,Electronics,2,723.18,0.2,1157.09,Debit Card,9.7,No
+TX-10385,66,East,Home & Garden,2,139.7,0.15,237.49,Bank Transfer,8.5,No
+TX-10386,63,East,Office Supplies,9,46.9,0.3,295.47,Debit Card,8.0,Yes
+TX-10387,48,East,Office Supplies,5,36.07,0.15,153.3,Bank Transfer,7.9,No
+TX-10388,52,South,Electronics,2,700.72,0.15,1191.22,PayPal,6.2,Yes
+TX-10389,50,South,Clothing,9,50.96,,389.84,Bank Transfer,7.0,No
+TX-10390,69,South,Furniture,9,118.99,0.0,1070.91,Bank Transfer,10.0,No
+TX-10391,38,West,Electronics,1,597.17,0.1,537.45,PayPal,5.5,No
+TX-10392,49,West,Electronics,3,320.05,0.1,864.14,PayPal,10.0,No
+TX-10393,40,West,Furniture,4,97.83,0.3,273.92,PayPal,,No
+TX-10394,50,North,Furniture,7,213.22,0.3,1044.78,Debit Card,9.6,No
+TX-10395,20,East,Electronics,4,421.49,0.15,1433.07,PayPal,4.7,No
+TX-10396,35,West,Home & Garden,2,75.9,0.0,151.8,Credit Card,8.3,No
+TX-10397,42,North,Electronics,7,445.95,0.15,2653.4,PayPal,5.9,No
+TX-10398,59,North,Office Supplies,6,32.72,0.0,196.32,PayPal,4.7,No
+TX-10399,48,East,Home & Garden,3,120.03,0.15,306.08,PayPal,7.6,No
+TX-10400,20,East,Office Supplies,6,22.42,0.05,127.79,Bank Transfer,9.0,No
+TX-10401,57,West,Furniture,6,216.83,0.05,1235.93,Debit Card,5.7,No
+TX-10402,63,North,Office Supplies,5,31.38,0.2,125.52,PayPal,4.5,No
+TX-10403,41,East,Electronics,4,170.45,0.15,579.53,Debit Card,7.0,No
+TX-10404,67,North,Home & Garden,1,46.58,0.3,32.61,Credit Card,7.0,No
+TX-10405,49,North,Office Supplies,6,56.81,0.1,306.77,Credit Card,8.2,No
+TX-10406,64,North,Clothing,2,86.38,0.2,138.21,PayPal,8.9,No
+TX-10407,39,West,Electronics,3,415.25,0.3,872.02,Credit Card,7.1,No
+TX-10408,40,East,Electronics,8,624.18,0.05,4743.77,Debit Card,10.0,No
+TX-10409,19,South,Electronics,6,555.8,0.15,2834.58,Bank Transfer,7.6,No
+TX-10410,44,South,Furniture,3,405.66,0.2,973.58,PayPal,6.6,No
+TX-10411,59,West,Office Supplies,7,25.05,0.15,149.05,Credit Card,4.3,No
+TX-10412,19,South,Clothing,4,24.54,0.05,93.25,Debit Card,6.7,No
+TX-10413,43,West,Office Supplies,9,12.81,0.2,92.23,Debit Card,6.6,No
+TX-10414,34,South,Home & Garden,5,76.96,0.05,365.56,Credit Card,8.9,No
+TX-10415,57,South,Electronics,3,543.9,0.0,1631.7,Debit Card,8.0,Yes
+TX-10416,50,South,Clothing,2,40.89,0.05,77.69,Debit Card,5.1,No
+TX-10417,26,South,Clothing,2,23.25,0.15,39.52,PayPal,7.5,No
+TX-10418,60,East,Clothing,3,78.38,0.1,211.63,Debit Card,8.4,No
+TX-10419,65,South,Clothing,2,50.87,0.05,96.65,Credit Card,10.0,No
+TX-10420,56,North,Clothing,4,26.45,0.3,74.06,PayPal,8.8,No
+TX-10421,46,West,Furniture,2,343.89,0.1,619.0,Credit Card,8.6,No
+TX-10422,59,South,Electronics,9,699.02,0.0,6291.18,Bank Transfer,,No
+TX-10423,43,South,Electronics,2,259.03,0.2,414.45,Credit Card,7.9,No
+TX-10424,52,West,Home & Garden,9,56.54,0.2,407.09,Credit Card,9.4,No
+TX-10425,67,East,Furniture,6,216.08,0.1,1166.83,PayPal,4.8,No
+TX-10426,42,North,Clothing,1,69.37,0.2,55.5,Debit Card,6.6,No
+TX-10427,41,West,Office Supplies,4,50.71,0.05,192.7,Credit Card,5.8,No
+TX-10428,30,East,Electronics,1,458.86,0.1,412.97,PayPal,7.9,Yes
+TX-10429,24,South,Electronics,6,313.72,0.15,1599.97,Bank Transfer,9.4,No
+TX-10430,53,North,Furniture,4,389.13,0.05,5175.415,PayPal,6.1,No
+TX-10431,62,East,Office Supplies,3,25.49,,72.65,PayPal,,No
+TX-10432,37,East,Electronics,3,312.76,0.05,891.37,Debit Card,6.5,Yes
+TX-10433,18,South,Office Supplies,9,35.75,0.15,273.49,Credit Card,8.8,No
+TX-10434,25,West,Electronics,6,756.81,0.0,4540.86,Bank Transfer,8.2,No
+TX-10435,63,East,Furniture,9,126.02,0.3,793.93,PayPal,8.0,No
+TX-10436,33,North,Electronics,5,636.25,0.2,2545.0,Credit Card,6.7,No
+TX-10437,31,South,Clothing,2,28.6,0.1,51.48,Credit Card,4.9,No
+TX-10438,29,North,Office Supplies,8,49.46,0.0,395.68,PayPal,8.1,No
+TX-10439,68,East,Office Supplies,5,25.39,0.1,114.26,Credit Card,5.7,Yes
+TX-10440,40,North,Electronics,2,735.04,0.2,1176.06,PayPal,10.0,No
+TX-10441,32,East,Electronics,4,569.51,0.15,1936.33,PayPal,8.2,Yes
+TX-10442,45,East,Office Supplies,9,26.34,0.05,225.21,PayPal,6.2,No
+TX-10443,51,West,Office Supplies,4,27.72,0.05,105.34,Bank Transfer,6.1,No
+TX-10444,19,South,Furniture,4,272.04,0.15,924.94,PayPal,7.0,No
+TX-10445,49,West,Electronics,2,422.25,0.0,844.5,Debit Card,6.8,No
+TX-10446,40,North,Furniture,6,195.39,0.0,1172.34,Credit Card,9.2,No
+TX-10447,39,West,Clothing,2,141.32,0.1,254.38,Bank Transfer,7.5,No
+TX-10448,68,North,Clothing,7,54.51,0.15,324.33,Credit Card,5.9,No
+TX-10449,42,South,Electronics,3,783.76,0.0,2351.28,Bank Transfer,10.0,Yes
+TX-10450,39,East,Office Supplies,3,35.16,0.15,89.66,Debit Card,7.3,No
+TX-10451,39,North,Electronics,5,395.78,0.2,1583.12,Bank Transfer,8.6,No
+TX-10452,66,North,Electronics,3,129.42,0.05,368.85,Bank Transfer,6.1,No
+TX-10453,69,East,Home & Garden,2,143.13,0.05,271.95,Bank Transfer,7.9,No
+TX-10454,59,East,Electronics,9,742.65,0.05,6349.66,Credit Card,7.8,Yes
+TX-10455,23,East,Office Supplies,2,52.94,0.15,90.0,PayPal,3.8,No
+TX-10456,32,East,Furniture,2,178.27,0.15,303.06,Credit Card,10.0,No
+TX-10457,60,South,Furniture,8,86.49,0.1,622.73,PayPal,9.5,No
+TX-10458,54,North,Furniture,9,188.52,0.05,1611.85,Credit Card,6.5,No
+TX-10459,50,South,Electronics,7,627.77,0.1,3954.95,Debit Card,5.2,Yes
+TX-10460,25,North,Office Supplies,3,43.68,0.05,124.49,Debit Card,7.8,Yes
+TX-10461,61,West,Office Supplies,9,18.96,0.1,153.58,Bank Transfer,7.4,Yes
+TX-10462,61,East,Electronics,3,773.97,0.1,2089.72,Debit Card,7.8,No
+TX-10463,22,South,Office Supplies,5,21.48,0.2,85.92,Bank Transfer,7.5,No
+TX-10464,56,South,Electronics,9,313.33,0.1,2537.97,PayPal,8.1,No
+TX-10465,21,West,Electronics,3,680.58,0.15,1735.48,Debit Card,9.8,No
+TX-10466,23,North,Office Supplies,7,10.1,0.1,63.63,PayPal,8.2,No
+TX-10467,62,East,Electronics,1,710.93,0.05,675.38,Credit Card,5.3,No
+TX-10468,49,South,Furniture,4,88.73,0.1,319.43,PayPal,9.7,No
+TX-10469,69,East,Furniture,4,412.47,0.0,1649.88,Credit Card,10.0,No
+TX-10470,47,North,Clothing,7,128.49,0.3,629.6,PayPal,10.0,Yes
+TX-10471,64,West,Electronics,8,167.57,0.05,1273.53,PayPal,5.2,No
+TX-10472,52,West,Electronics,1,269.33,0.0,269.33,Debit Card,7.6,No
+TX-10473,57,East,Electronics,5,108.68,0.05,516.23,PayPal,3.5,No
+TX-10474,69,East,Furniture,7,192.08,0.15,1142.88,Debit Card,8.2,No
+TX-10475,33,West,Furniture,4,104.31,0.3,292.07,Debit Card,6.2,No
+TX-10476,30,East,Electronics,4,518.85,0.3,1452.78,Bank Transfer,10.0,No
+TX-10477,67,North,Home & Garden,4,41.16,0.15,139.94,Bank Transfer,5.8,No
+TX-10478,59,East,Electronics,6,309.94,0.3,1301.75,Credit Card,4.2,No
+TX-10479,47,East,Office Supplies,7,35.96,0.15,213.96,PayPal,6.4,Yes
+TX-10480,36,South,Furniture,2,255.31,0.0,510.62,Credit Card,,No
+TX-10481,34,East,Clothing,5,78.07,0.2,312.28,PayPal,8.6,No
+TX-10482,36,West,Furniture,4,434.38,0.05,1650.64,Bank Transfer,3.5,No
+TX-10483,45,West,Clothing,3,52.07,0.15,132.78,Bank Transfer,7.3,No
+TX-10484,43,South,Office Supplies,7,21.71,0.05,144.37,PayPal,3.5,No
+TX-10485,54,North,Clothing,6,106.05,0.0,636.3,PayPal,6.6,Yes
+TX-10486,43,West,Electronics,7,229.73,0.2,1286.49,Bank Transfer,10.0,No
+TX-10487,40,West,Clothing,5,118.0,0.0,590.0,Bank Transfer,7.8,No
+TX-10488,26,North,Office Supplies,6,37.84,0.3,158.93,Credit Card,5.6,No
+TX-10489,29,West,Clothing,5,137.57,0.05,653.46,Bank Transfer,7.1,No
+TX-10490,18,West,Office Supplies,7,31.45,0.2,176.12,PayPal,7.2,No
+TX-10491,18,South,Furniture,2,152.46,0.3,213.44,Credit Card,8.1,No
+TX-10492,64,East,Office Supplies,5,44.82,0.2,179.28,PayPal,4.7,No
+TX-10493,51,South,Furniture,6,310.29,0.3,1303.22,Debit Card,8.3,No
+TX-10494,49,North,Electronics,6,465.01,0.0,2790.06,Credit Card,2.3,Yes
+TX-10495,65,South,Electronics,5,144.55,0.15,614.34,PayPal,6.1,No
+TX-10496,42,West,Electronics,7,681.96,0.05,4535.03,Bank Transfer,6.3,No
+TX-10497,57,North,Electronics,8,519.28,0.1,3738.82,Debit Card,8.3,No
+TX-10498,62,South,Clothing,7,135.0,0.1,850.5,PayPal,7.2,No
+TX-10499,18,South,Electronics,5,165.7,0.0,828.5,Credit Card,,Yes

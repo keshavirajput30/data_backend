@@ -1,0 +1,52 @@
+# ============================================================
+# DataLens AI Backend — .gitignore
+# ============================================================
+
+# Secrets — NEVER commit
+.env
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.Python
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+
+# Test & coverage
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+*.cover
+
+# Session / model storage
+storage/
+sessions/
+*.joblib
+*.pkl
+
+# Logs
+*.log
+uvicorn_stdout.log
+uvicorn_stderr.log
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/settings.json
+*.swp
+*~
